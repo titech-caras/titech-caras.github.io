@@ -12,12 +12,37 @@
 
 - name: 渡辺ニコラス
   photo: nicolas-watanabe.jpg
-  info: 2024年12月仮配属
+  info: 2026年4月進学
   email: watanabe.n.ao@m.titech.ac.jp
   website:
 
 - name: 西村和馬
   photo: kazuma-nishimura.jpg
-  info: 2024年12月仮配属
+  info: 2026年4月進学
   email: nishimura.k.93df@m.isct.ac.jp
   website:
+
+- name: 石垣翔冴
+  photo: shogo-ishigaki.jpg
+  info: 2026年4月入学
+  email: ishigaki.s.5a4d@m.isct.ac.jp
+  website:
+
+- name: 森下彩音
+  photo: ayane-morishita.jpg
+  info: 2026年4月入学（実質的な指導は <a href="https://sites.google.com/view/yukohara/home">原先生</a>）
+  email: morishita.a.fe2b@m.isct.ac.jp
+  website:
+
+- name: 木藤和輝
+  photo: kazuki-kidoh.jpg
+  info: 2026年4月入学（実質的な指導は <a href="https://sites.google.com/view/yukohara/home">原先生</a>）
+  email: kidoh.k.eece@m.isct.ac.jp
+  website:
+
+- name: 加納優吾
+  photo: yugo-kano.jpg
+  info: 2026年10月進学
+  email: kano.y.5802@m.isct.ac.jp
+  website:
+
