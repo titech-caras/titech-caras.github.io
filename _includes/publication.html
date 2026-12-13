@@ -1,0 +1,6 @@
+<ul style="list-style-type: none"><li>
+<b>{{ include.pub.title }}</b><br />
+<em>{{ include.pub.authors }}</em><br />
+{{ include.pub.venue }}, {{ include.pub.year }}. {% if include.pub.rate %}(acceptance rate: {{ include.pub.rate }}){% endif %}<br />
+{% if include.pub.award %}<font class="award"><b>{{ include.pub.award }}</b></font><br />{% endif %}
+</li></ul>

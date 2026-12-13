@@ -1,0 +1,30 @@
+{% comment %}
+  Lists every _data/publications-YYYY.yml file, newest year first.
+  Adding a new year only needs a new data file; no page edits.
+  Parameters:
+    lang   - "en" shows only entries with language: English
+    suffix - text after the year in the heading (e.g. " 年")
+{% endcomment %}
+{% assign pub_years = "" | split: "" %}
+{% for entry in site.data %}
+  {% assign key = entry[0] %}
+  {% if key contains "publications-" %}
+    {% assign y = key | remove: "publications-" %}
+    {% assign pub_years = pub_years | push: y %}
+  {% endif %}
+{% endfor %}
+{% assign pub_years = pub_years | sort | reverse %}
+{% for y in pub_years %}
+  {% assign key = "publications-" | append: y %}
+  {% if include.lang == "en" %}
+    {% assign pubs = site.data[key] | where: "language", "English" %}
+  {% else %}
+    {% assign pubs = site.data[key] %}
+  {% endif %}
+  {% if pubs.size > 0 %}
+<h3 id="{{ y }}">{{ y }}{{ include.suffix }}</h3>
+    {% for pub in pubs %}
+{% include publication.html pub=pub %}
+    {% endfor %}
+  {% endif %}
+{% endfor %}
