@@ -3,7 +3,7 @@
   authors: "Shao-Yu Huang, Jungi Jeong, Hiroshi Sasaki, Changhee Jung."
   venue: "In Proceedings of the 47th IEEE Symposium on Real-Time Systems (RTSS)"
   month: Dec.
-  year: 2026 (to appear)
+  year: 2026
   rate:
 
 - title: "Exploiting Decompression Latency for Covert Channels in Inter-Line-Compressed LLCs."
