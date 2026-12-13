@@ -1,32 +1,33 @@
-- title: "Lightweight and Tunable Soft Error Resilience for Protecting Caches and Memory against 2-Bit Errors."
+# No trailing period on title or authors: each goes on its own line on the page
+- title: "Lightweight and Tunable Soft Error Resilience for Protecting Caches and Memory against 2-Bit Errors"
   language: English
-  authors: "Shao-Yu Huang, Jungi Jeong, Hiroshi Sasaki, Changhee Jung."
+  authors: "Shao-Yu Huang, Jungi Jeong, Hiroshi Sasaki, Changhee Jung"
   venue: "In Proceedings of the 47th IEEE Symposium on Real-Time Systems (RTSS)"
   month: Dec.
   year: 2026
   rate:
 
-- title: "Exploiting Decompression Latency for Covert Channels in Inter-Line-Compressed LLCs."
+- title: "Exploiting Decompression Latency for Covert Channels in Inter-Line-Compressed LLCs"
   language: English
-  authors: "David K. Oh, Hiroshi Sasaki."
+  authors: "David K. Oh, Hiroshi Sasaki"
   venue: "IEEE Computer Architecture Letters (CAL), Vol.25, Issue 2"
   pages: "399--402"
   month: Sep.
   year: 2026
   rate:
 
-- title: "Improving Indirect Branch Prediction in Interpreters via Hardware/Software Co-Design."
+- title: "Improving Indirect Branch Prediction in Interpreters via Hardware/Software Co-Design"
   language: English
-  authors: "Linfeng Zheng, Hiroshi Sasaki."
+  authors: "Linfeng Zheng, Hiroshi Sasaki"
   venue: "IEEE Computer Architecture Letters (CAL), Vol.25, Issue 2"
   pages: "419--422"
   month: Sep.
   year: 2026
   rate:
 
-- title: "Hardware-Accelerated Parallel Wrong-Path Execution for Spectre Gadget Detection."
+- title: "Hardware-Accelerated Parallel Wrong-Path Execution for Spectre Gadget Detection"
   language: English
-  authors: "Fangzheng Lin, Zeyu Gao, Yanru Lin, Yangyu Chen, Hiroshi Sasaki."
+  authors: "Fangzheng Lin, Zeyu Gao, Yanru Lin, Yangyu Chen, Hiroshi Sasaki"
   venue: "IEEE Computer Architecture Letters (CAL), Vol.25, Issue 1"
   pages: "239--242"
   month: Jun.
