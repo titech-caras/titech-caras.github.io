@@ -10,7 +10,7 @@ CARAS (<span class="bigger"><b>C</b></span>omputer <span class="bigger"><b>Ar</b
 
 **一緒に研究する仲間を募集しています！
 まだまだ手探りですが [こんな研究室](message) にしていきたいと思っています。
-計算機アーキテクチャをはじめとするコンピュータシステムの基盤技術やコンピュータセキュリティに興味がある方はぜひ佐々木に連絡を（[メール](mailto:sasaki@ict.eng.isct.ac.jp) や [X（旧Twitter）](https://twitter.com/hrshssk) などで）してください。**
+計算機アーキテクチャをはじめとするコンピュータシステムの基盤技術やコンピュータセキュリティに興味がある方はぜひ佐々木に連絡を（[メール](mailto:sasaki@ict.eng.isct.ac.jp) や [X](https://x.com/hrshssk) で）してください。**
 
 **東京科学大情報通信系にあるコンピュータシステム関連の研究室を紹介した [文章](https://hiroshi-sasaki.github.io/blog/2026/12/13/introduction-to-systems-labs-in-sciencetokyo-ict.html) を書いてみました（2026 年 12 月時点）。興味のある方は読んでみてください。**
 
