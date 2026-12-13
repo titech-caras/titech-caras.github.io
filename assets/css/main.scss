@@ -33,6 +33,14 @@ figcaption {
 .navbar a[lang="ja"] .glyphicon-globe {
   font-size: 16px;
 }
+/* On the Japanese pages, the neighboring kanji/kana items sit ~1px higher than Latin capitals,
+   so lift the "English" link 1px; the globe keeps its position (3px - 1px) */
+.navbar a[lang="en"] {
+  top: -1px;
+}
+.navbar a[lang="en"] .glyphicon-globe {
+  top: 3px;
+}
 
 p.byline {
   text-align: center;
