@@ -8,4 +8,8 @@
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
 <link rel="shortcut icon" type ="image/x-icon" href="{{ site.url }}{{ site.baseurl }}/favicon.ico?">
 
+{% if jekyll.environment == 'production' %}
+<script data-goatcounter="https://titech-caras.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{% endif %}
+
 </head>
