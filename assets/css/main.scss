@@ -1,6 +1,8 @@
 ---
 ---
 
+// Glyphicon fonts live in /files/fonts/; paths are relative to this file (/assets/css/)
+$icon-font-path: "../../files/fonts/";
 @import "bootstrap";
 
 img {
