@@ -20,10 +20,19 @@ description: > # this means to ignore newlines until "baseurl:"
 baseurl: ""
 url: ""
 
+# Setting `exclude` replaces Jekyll's default list, so its defaults
+# (Gemfile, Gemfile.lock, node_modules, vendor/...) are repeated here.
 exclude:
   - LICENSE
   - CNAME
   - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
 include:
   - _pages
 

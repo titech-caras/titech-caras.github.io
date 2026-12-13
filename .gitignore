@@ -2,5 +2,6 @@
 .DS_Store
 _site/
 .sass-cache/
-*.orig.jpg
+# Original photos from students (files/images/people/<name>.orig.<ext>); never tracked
+files/images/people/**/*.orig.*
 alumni
