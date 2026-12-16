@@ -78,15 +78,6 @@ firstp {
   line-height: 1.5em;
 }
 
-/* Home page links under the recruiting message: no bullets, a thin gray bar on the left instead */
-.home-links {
-  list-style: none;
-  padding-left: 12px;
-  border-left: 3px solid #ddd;
-}
-/* A little space between items so wrapped lines on phones don't run into the next item */
-.home-links li + li { margin-top: 4px; }
-
 #news p {
     text-align: left;
 }

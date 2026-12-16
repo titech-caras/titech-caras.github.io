@@ -13,4 +13,3 @@ CARAS (<span class="bigger"><b>C</b></span>omputer <span class="bigger"><b>Ar</b
 - 研究室の雰囲気や指導方針：[進学希望の方へ](message)
 - 系内のコンピュータシステム関連研究室の紹介（2026 年 12 月時点）：[ブログ記事](https://hiroshi-sasaki.github.io/blog/2026/12/13/introduction-to-systems-labs-in-sciencetokyo-ict.html)
 - 留学生で IGP プログラム志望の方：[佐々木のページ](https://hiroshi-sasaki.github.io/index-en.html)
-{: .home-links}
